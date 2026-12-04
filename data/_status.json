@@ -1,5 +1,5 @@
 {
- "run_kst": "2026-12-04 07:17",
+ "run_kst": "2026-12-04 20:39",
  "results": [
   {
    "date": "20261204",
@@ -60,60 +60,6 @@
    "ep": "etf_hold",
    "path": "etp/etf_bydd_trd",
    "http": 200,
-   "msg": {},
-   "total_rows": 0,
-   "kept": 0
-  },
-  {
-   "date": "20261203",
-   "ep": "kospi_stock",
-   "path": "sto/stk_bydd_trd",
-   "http": 200,
-   "msg": {},
-   "total_rows": 0,
-   "kept": 0
-  },
-  {
-   "date": "20261203",
-   "ep": "kospi_index",
-   "path": "idx/kospi_dd_trd",
-   "http": 200,
-   "msg": {},
-   "total_rows": 0,
-   "kept": 0
-  },
-  {
-   "date": "20261203",
-   "ep": "gold",
-   "path": "gen/gold_bydd_trd",
-   "http": 200,
-   "msg": {},
-   "total_rows": 0,
-   "kept": 0
-  },
-  {
-   "date": "20261203",
-   "ep": "bond_kts",
-   "path": "bon/kts_bydd_trd",
-   "http": 200,
-   "msg": {},
-   "total_rows": 0,
-   "kept": 0
-  },
-  {
-   "date": "20261203",
-   "ep": "bond_index",
-   "path": "idx/bon_dd_trd",
-   "http": 200,
-   "msg": {},
-   "total_rows": 0,
-   "kept": 0
-  },
-  {
-   "date": "20261202",
-   "ep": "etf_hold",
-   "path": "etp/etf_bydd_trd",
-   "http": 200,
    "total_rows": 1194,
    "fields": [
     "BAS_DD",
@@ -139,7 +85,7 @@
    "kept": 36
   },
   {
-   "date": "20261202",
+   "date": "20261203",
    "ep": "kospi_stock",
    "path": "sto/stk_bydd_trd",
    "http": 200,
@@ -164,7 +110,7 @@
    "kept": 2
   },
   {
-   "date": "20261202",
+   "date": "20261203",
    "ep": "kospi_index",
    "path": "idx/kospi_dd_trd",
    "http": 200,
@@ -186,7 +132,7 @@
    "kept": 2
   },
   {
-   "date": "20261202",
+   "date": "20261203",
    "ep": "gold",
    "path": "gen/gold_bydd_trd",
    "http": 200,
@@ -207,11 +153,11 @@
    "kept": 2
   },
   {
-   "date": "20261202",
+   "date": "20261203",
    "ep": "bond_kts",
    "path": "bon/kts_bydd_trd",
    "http": 200,
-   "total_rows": 9,
+   "total_rows": 10,
    "fields": [
     "BAS_DD",
     "MKT_NM",
@@ -231,10 +177,10 @@
     "ACC_TRDVOL",
     "ACC_TRDVAL"
    ],
-   "kept": 9
+   "kept": 10
   },
   {
-   "date": "20261202",
+   "date": "20261203",
    "ep": "bond_index",
    "path": "idx/bon_dd_trd",
    "http": 200,
