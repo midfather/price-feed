@@ -1,14 +1,14 @@
 {
- "time_kst": "2026-12-19 03:03",
+ "time_kst": "2026-12-19 06:53",
  "futures": {
   "USDKRW": {
-   "price": 1342.3,
-   "chg_pct": 0.02,
+   "price": 1343.5,
+   "chg_pct": 0.11,
    "code": "FX@KRW"
   },
   "VIX": {
-   "price": 18.19,
-   "chg_pct": -10.75,
+   "price": 17.39,
+   "chg_pct": -14.67,
    "code": "VIX"
   }
  }
