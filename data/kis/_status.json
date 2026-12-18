@@ -1,5 +1,5 @@
 {
- "run_kst": "2026-12-18 10:30",
+ "run_kst": "2026-12-18 11:12",
  "calls": [
   {
    "path": "/uapi/domestic-stock/v1/quotations/inquire-price",
@@ -236,8 +236,8 @@
    "path": "/uapi/overseas-price/v1/quotations/price",
    "tr": "HHDFS00000300",
    "code": null,
-   "ok": false,
-   "msg": "Remote end closed connection without response"
+   "ok": true,
+   "msg": "정상처리 되었습니다."
   },
   {
    "path": "/uapi/overseas-price/v1/quotations/price",
@@ -612,6 +612,6 @@
   }
  ],
  "token": "reused",
- "ok": 72,
- "fail": 15
+ "ok": 73,
+ "fail": 14
 }
