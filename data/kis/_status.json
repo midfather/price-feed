@@ -1,12 +1,12 @@
 {
- "run_kst": "2026-12-18 03:19",
+ "run_kst": "2026-12-18 10:30",
  "calls": [
   {
-   "path": "/oauth2/tokenP",
-   "tr": null,
-   "code": null,
+   "path": "/uapi/domestic-stock/v1/quotations/inquire-price",
+   "tr": "FHKST01010100",
+   "code": "005930",
    "ok": true,
-   "msg": null
+   "msg": "정상처리 되었습니다."
   },
   {
    "path": "/uapi/domestic-stock/v1/quotations/inquire-price",
@@ -236,8 +236,8 @@
    "path": "/uapi/overseas-price/v1/quotations/price",
    "tr": "HHDFS00000300",
    "code": null,
-   "ok": true,
-   "msg": "정상처리 되었습니다."
+   "ok": false,
+   "msg": "Remote end closed connection without response"
   },
   {
    "path": "/uapi/overseas-price/v1/quotations/price",
@@ -611,7 +611,7 @@
    "msg": "정상처리 되었습니다."
   }
  ],
- "token": "new",
- "ok": 73,
- "fail": 14
+ "token": "reused",
+ "ok": 72,
+ "fail": 15
 }

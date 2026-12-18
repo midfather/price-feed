@@ -1,4 +1,5 @@
 stck_bsop_date,stck_clpr,prsn_ntby_qty,frgn_ntby_qty,orgn_ntby_qty,prsn_ntby_tr_pbmn,frgn_ntby_tr_pbmn,orgn_ntby_tr_pbmn
+20261218,62205,,,,,,
 20261217,61915,1581,-75,-1506,98,-5,-94
 20261216,60520,-160,-8,160,-10,0,10
 20261215,60955,-426,-13,431,-26,-1,26
@@ -18,4 +19,3 @@ stck_bsop_date,stck_clpr,prsn_ntby_qty,frgn_ntby_qty,orgn_ntby_qty,prsn_ntby_tr_
 20261125,54000,434,18,-471,23,1,-25
 20261124,55900,-240,12,249,-13,1,14
 20261123,52745,-1578,30,1740,-84,2,92
-20261120,54635,-215,2,176,-12,0,10
