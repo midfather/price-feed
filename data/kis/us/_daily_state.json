@@ -1,0 +1,11 @@
+{
+ "done": "20261218",
+ "run_kst": "2026-12-21 11:32",
+ "upto": "20261218",
+ "ok": 19,
+ "total": 19,
+ "missing": [],
+ "fail": [
+  "SGOV: RemoteDisconnected Remote end closed connection without response"
+ ]
+}

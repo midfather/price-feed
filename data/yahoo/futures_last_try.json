@@ -1,0 +1,63 @@
+{
+ "time_kst": "2026-12-21 14:43",
+ "ES=F": {
+  "price": 7386.25,
+  "prev_close": 7372.0,
+  "chg_pct": 0.19,
+  "time": "2026-12-21T05:33:30+00:00",
+  "host": "query1",
+  "src": "Yahoo",
+  "tried": [
+   {
+    "src": "메리츠",
+    "ok": false,
+    "note": "ES 값 낡음(2026-12-21T11:57:07+09:00)"
+   },
+   {
+    "src": "한국투자",
+    "ok": false,
+    "note": "선물 항목 없음(해외선물 TR 응답 없음)"
+   },
+   {
+    "src": "네이버",
+    "ok": false,
+    "note": "EScv1 HTTPError HTTP Error 409: Conflict; ESc1 HTTPError HTTP Error 409: Conflict; ES HTTPError HTTP Error 409: Conflict"
+   },
+   {
+    "src": "Yahoo",
+    "ok": true,
+    "note": "ok"
+   }
+  ]
+ },
+ "NQ=F": {
+  "price": 28241.0,
+  "prev_close": 28118.25,
+  "chg_pct": 0.44,
+  "time": "2026-12-21T05:33:29+00:00",
+  "host": "query1",
+  "src": "Yahoo",
+  "tried": [
+   {
+    "src": "메리츠",
+    "ok": false,
+    "note": "NQ 값 낡음(2026-12-21T11:57:07+09:00)"
+   },
+   {
+    "src": "한국투자",
+    "ok": false,
+    "note": "선물 항목 없음(해외선물 TR 응답 없음)"
+   },
+   {
+    "src": "네이버",
+    "ok": false,
+    "note": "NQcv1 HTTPError HTTP Error 409: Conflict; NQc1 HTTPError HTTP Error 409: Conflict; NQ HTTPError HTTP Error 409: Conflict"
+   },
+   {
+    "src": "Yahoo",
+    "ok": true,
+    "note": "ok"
+   }
+  ]
+ }
+}
