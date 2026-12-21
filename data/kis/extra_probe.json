@@ -1,5 +1,5 @@
 {
- "time_kst": "2026-12-21 14:17",
+ "time_kst": "2026-12-22 06:38",
  "probe": {
   "ES": {
    "code": "ESH27",
@@ -12,8 +12,8 @@
    "keys": []
   },
   "K200F": {
-   "code": "101T03",
-   "ok": false
+   "code": "A01703",
+   "ok": true
   },
   "USDKRW": {
    "code": "FX@KRW",
