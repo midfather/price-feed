@@ -1,24 +1,24 @@
 {
- "time_kst": "2026-12-25 14:44",
+ "time_kst": "2026-12-26 04:16",
  "probe": {
   "NDX": {
    "code": "NDX",
-   "rows": 82,
+   "rows": 81,
    "ok": true
   },
   "SPX": {
    "code": "SPX",
-   "rows": 82,
+   "rows": 81,
    "ok": true
   },
   "IXIC": {
    "code": "COMP",
-   "rows": 82,
+   "rows": 81,
    "ok": true
   },
   "SOX": {
    "code": "SOX",
-   "rows": 82,
+   "rows": 81,
    "ok": true
   }
  }
