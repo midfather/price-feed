@@ -1,5 +1,5 @@
 {
- "run_kst": "2026-12-26 11:23",
+ "run_kst": "2026-12-26 11:59",
  "calls": [
   {
    "path": "/uapi/domestic-stock/v1/quotations/inquire-price",
@@ -215,15 +215,15 @@
    "path": "/uapi/overseas-price/v1/quotations/price",
    "tr": "HHDFS00000300",
    "code": null,
-   "ok": true,
-   "msg": "정상처리 되었습니다."
+   "ok": false,
+   "msg": "{\"rt_cd\":\"1\",\"msg_cd\":\"EGW00300\",\"msg1\":\"Gateway 라우팅 오류가 발생했습니다.\"}"
   },
   {
    "path": "/uapi/overseas-price/v1/quotations/price",
    "tr": "HHDFS00000300",
    "code": null,
-   "ok": true,
-   "msg": "정상처리 되었습니다."
+   "ok": false,
+   "msg": "{\"rt_cd\":\"1\",\"msg_cd\":\"EGW00300\",\"msg1\":\"Gateway 라우팅 오류가 발생했습니다.\"}"
   },
   {
    "path": "/uapi/overseas-price/v1/quotations/price",
@@ -395,6 +395,6 @@
   }
  ],
  "token": "reused",
- "ok": 53,
- "fail": 0
+ "ok": 51,
+ "fail": 2
 }
