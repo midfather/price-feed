@@ -1,12 +1,12 @@
 {
- "run_kst": "2026-12-26 08:11",
+ "run_kst": "2026-12-26 11:23",
  "calls": [
   {
-   "path": "/oauth2/tokenP",
-   "tr": null,
-   "code": null,
+   "path": "/uapi/domestic-stock/v1/quotations/inquire-price",
+   "tr": "FHKST01010100",
+   "code": "005930",
    "ok": true,
-   "msg": null
+   "msg": "정상처리 되었습니다."
   },
   {
    "path": "/uapi/domestic-stock/v1/quotations/inquire-price",
@@ -394,7 +394,7 @@
    "msg": "정상처리 되었습니다."
   }
  ],
- "token": "new",
+ "token": "reused",
  "ok": 53,
  "fail": 0
 }
