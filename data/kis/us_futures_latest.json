@@ -1,9 +1,9 @@
 {
- "time_kst": "2026-12-28 09:43",
+ "time_kst": "2026-12-28 11:51",
  "futures": {
   "USDKRW": {
-   "price": 1335.6,
-   "chg_pct": -0.1,
+   "price": 1334.1,
+   "chg_pct": -0.22,
    "code": "FX@KRW"
   },
   "VIX": {
@@ -12,8 +12,8 @@
    "code": "VIX"
   },
   "K200F": {
-   "price": 789.25,
-   "chg_pct": -0.94,
+   "price": 786.9,
+   "chg_pct": -1.24,
    "code": "A01703"
   }
  }
