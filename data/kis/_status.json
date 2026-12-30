@@ -1,5 +1,5 @@
 {
- "run_kst": "2026-12-30 11:44",
+ "run_kst": "2026-12-30 12:31",
  "calls": [
   {
    "path": "/uapi/domestic-stock/v1/quotations/inquire-price",
@@ -117,8 +117,8 @@
    "path": "/uapi/domestic-stock/v1/quotations/inquire-price",
    "tr": "FHKST01010100",
    "code": "147970",
-   "ok": false,
-   "msg": "The read operation timed out"
+   "ok": true,
+   "msg": "정상처리 되었습니다."
   },
   {
    "path": "/uapi/domestic-stock/v1/quotations/inquire-time-itemchartprice",
@@ -395,6 +395,6 @@
   }
  ],
  "token": "reused",
- "ok": 52,
- "fail": 1
+ "ok": 53,
+ "fail": 0
 }
