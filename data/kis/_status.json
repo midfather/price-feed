@@ -1,5 +1,5 @@
 {
- "run_kst": "2026-12-31 11:48",
+ "run_kst": "2026-12-31 12:42",
  "calls": [
   {
    "path": "/uapi/domestic-stock/v1/quotations/inquire-price",
