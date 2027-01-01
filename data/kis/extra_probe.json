@@ -1,17 +1,17 @@
 {
- "time_kst": "2027-01-01 05:29",
+ "time_kst": "2027-01-01 11:46",
  "probe": {
   "K200F": {
-   "code": "A01703",
-   "ok": true
+   "code": "A01706",
+   "ok": false
   },
   "USDKRW": {
-   "code": "FX@KRW",
-   "ok": true
+   "code": "USDKRW",
+   "ok": false
   },
   "VIX": {
-   "code": "VIX",
-   "ok": true
+   "code": "VIXI",
+   "ok": false
   }
  }
 }
