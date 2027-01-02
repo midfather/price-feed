@@ -1,25 +1,25 @@
 {
- "time_kst": "2027-01-02 05:48",
+ "time_kst": "2027-01-02 11:43",
  "probe": {
   "NDX": {
-   "code": "NDX100",
-   "rows": 0,
-   "ok": false
+   "code": "NDX",
+   "rows": 79,
+   "ok": true
   },
   "SPX": {
-   "code": "GSPC",
-   "rows": 0,
-   "ok": false
+   "code": "SPX",
+   "rows": 79,
+   "ok": true
   },
   "IXIC": {
-   "code": "IXIC",
-   "rows": 0,
-   "ok": false
+   "code": "COMP",
+   "rows": 79,
+   "ok": true
   },
   "SOX": {
-   "code": ".SOX",
-   "rows": 0,
-   "ok": false
+   "code": "SOX",
+   "rows": 79,
+   "ok": true
   }
  }
 }
